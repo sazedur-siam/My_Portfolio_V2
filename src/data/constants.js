@@ -3,7 +3,6 @@ import {
   SiAntdesign,
   SiClaude,
   SiCss,
-  SiDocker,
   SiExpress,
   SiGithubactions,
   SiGooglegemini,
@@ -14,9 +13,6 @@ import {
   SiMui,
   SiNextdotjs,
   SiNodedotjs,
-  SiOllama,
-  SiPostgresql,
-  SiPython,
   SiReact,
   SiReactquery,
   SiRedux,
@@ -36,11 +32,8 @@ import {
   TbPrompt,
   TbRobot,
   TbSitemap,
-  TbSparkles,
-  TbSql,
   TbTerminal2,
   TbTestPipe,
-  TbTopologyStar3,
 } from "react-icons/tb";
 import depthreatImg from "@/images/projects/depthreat.webp";
 import luiImg from "@/images/projects/lui.webp";
@@ -64,11 +57,11 @@ export const Bio = {
   // IANA zone for the live local-time clock in the top bar.
   timezone: "Asia/Dhaka",
   availability: "Open to remote & international roles",
-  experience: "4 years",
+  experience: "3 years",
   // Leave empty to hide the email row in Contact.
   email: "",
   stats: [
-    { value: "4", label: "Years of professional experience" },
+    { value: "3", label: "Years of professional experience" },
     { value: "650K+", label: "Companies screened in Dealflow" },
     { value: "50+", label: "Developers tracked on AI Analytics" },
     { value: "100+", label: "First-round interviews via Recruitment AI" },
@@ -79,10 +72,10 @@ export const Bio = {
     "I build web applications, with a growing focus on AI engineering.",
   ],
   description:
-    "With 4 years of professional experience—most recently building and shipping production applications for Scandinavian clients at a Swedish software company—I've delivered end-to-end features across an investment management platform covering 650K+ companies, an AI usage observability platform tracking 50+ developers, and an AI-driven interview platform. I work directly with clients to understand business needs, clarify requirements, and turn them into practical, user-friendly solutions.",
+    "With 3 years of professional experience—most recently building and shipping production applications for Scandinavian clients at a Swedish software company—I've delivered end-to-end features across an investment management platform covering 650K+ companies, an AI usage observability platform tracking 50+ developers, and an AI-driven interview platform. I work directly with clients to understand business needs, clarify requirements, and turn them into practical, user-friendly solutions.",
   github: "https://github.com/sazedur-siam",
   resume:
-    "https://drive.google.com/file/d/1j7WgpYKSRDY-KgBz-6IF7w5PWFxFzr1J/view?usp=drive_link",
+    "https://drive.google.com/file/d/1rEqng43XdYPk4nIsu2Lr9TaKaUDa4Hv0/view?usp=drive_link",
   linkedin: "https://www.linkedin.com/in/md-sazedur-rahman-837179335/",
 };
 
@@ -92,7 +85,6 @@ export const skills = [
     skills: [
       { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E", iconBg: "#000000" },
       { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
-      { name: "Python", icon: SiPython, color: "#3776AB" },
       { name: "HTML", icon: SiHtml5, color: "#E34F26" },
     ],
   },
@@ -123,16 +115,16 @@ export const skills = [
     skills: [
       { name: "Node.js", icon: SiNodedotjs, color: "#5FA04E" },
       { name: "Express.js", icon: SiExpress, color: "#000000" },
-      { name: "SQL", icon: TbSql, color: "#336791" },
-      { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
       { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
     ],
   },
   {
-    title: "Testing, DevOps & Cloud",
+    title: "Testing",
+    skills: [{ name: "Playwright", icon: TbTestPipe, color: "#2EAD33" }],
+  },
+  {
+    title: "DevOps & Cloud",
     skills: [
-      { name: "Playwright", icon: TbTestPipe, color: "#2EAD33" },
-      { name: "Docker", icon: SiDocker, color: "#2496ED" },
       { name: "GitHub Actions", icon: SiGithubactions, color: "#2088FF" },
       { name: "CI/CD", icon: TbInfinity, color: "#0A66C2" },
       { name: "Vercel", icon: SiVercel, color: "#000000" },
@@ -143,7 +135,6 @@ export const skills = [
     skills: [
       { name: "Prompt Engineering", icon: TbPrompt },
       { name: "Context Engineering", icon: TbBrain },
-      { name: "RAG", icon: TbTopologyStar3 },
       { name: "Agentic Workflows", icon: TbRobot },
       { name: "Token Optimization", icon: TbCoins },
     ],
@@ -155,7 +146,6 @@ export const skills = [
       { name: "Gemini API", icon: SiGooglegemini, color: "#8E75B2" },
       { name: "MCP Servers", icon: SiModelcontextprotocol, color: "#000000" },
       { name: "Claude Code Skills", icon: TbTerminal2 },
-      { name: "Ollama (Local LLMs)", icon: SiOllama, color: "#000000" },
     ],
   },
   {
