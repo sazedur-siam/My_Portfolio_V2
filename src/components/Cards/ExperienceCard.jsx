@@ -86,10 +86,22 @@ const DetailedEntry = ({ experience }) => (
 const SimpleEntry = ({ experience }) => (
   <>
     <DateLine>{experience.date}</DateLine>
-    <Heading>{experience.company}</Heading>
+    <Heading>
+      {experience.company}
+      {experience.location && ` — ${experience.location}`}
+    </Heading>
     <Role>{experience.role}</Role>
     {experience.desc && (
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{experience.desc}</p>
+    )}
+    {experience.points && (
+      <ul className="mt-3 flex list-disc flex-col gap-1.5 pl-5 text-sm leading-relaxed text-muted-foreground marker:text-primary">
+        {experience.points.map((point) => (
+          <li key={point}>
+            <Point text={point} />
+          </li>
+        ))}
+      </ul>
     )}
     {experience.skills && (
       <div className="mt-3">

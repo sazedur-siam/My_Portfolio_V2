@@ -9,7 +9,6 @@ import Navbar from "@/components/Navbar";
 import ProjectDetails from "@/components/ProjectDetails";
 import Projects from "@/components/Projects";
 import Skills from "@/components/Skills";
-import { training } from "@/data/constants";
 
 function App() {
   const [openModal, setOpenModal] = useState({ state: false, project: null });
@@ -24,7 +23,6 @@ function App() {
             <About />
             <Skills />
             <Experience />
-            <Experience id="training" label="Training" items={training} timeline="last" />
             <Education />
           </div>
           <Projects setOpenModal={setOpenModal} />

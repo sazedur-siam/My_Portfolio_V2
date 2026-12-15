@@ -2,12 +2,11 @@ import ExperienceCard from "@/components/Cards/ExperienceCard";
 import ResumeRow from "@/components/ResumeRow";
 import { experiences } from "@/data/constants";
 
-// Also used for Training: pass `id`, `label`, `items` and `timeline`.
 const Experience = ({
   id = "experience",
   label = "Experience",
   items = experiences,
-  timeline = "first",
+  timeline,
 }) => (
   <ResumeRow id={id} label={label} timeline={timeline}>
     <ol className="flex flex-col divide-y divide-border">

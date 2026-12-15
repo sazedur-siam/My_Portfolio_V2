@@ -64,14 +64,14 @@ export const Bio = {
   // IANA zone for the live local-time clock in the top bar.
   timezone: "Asia/Dhaka",
   availability: "Open to remote & international roles",
-  experience: "2.5 years",
+  experience: "4 years",
   // Leave empty to hide the email row in Contact.
   email: "",
   stats: [
-    { value: "2.5", label: "Years shipping production apps" },
+    { value: "4", label: "Years of professional experience" },
     { value: "650K+", label: "Companies screened in Dealflow" },
     { value: "50+", label: "Developers tracked on AI Analytics" },
-    { value: "5", label: "Investment targets found via IMS" },
+    { value: "100+", label: "First-round interviews via Recruitment AI" },
   ],
   // About intro: [dark sentence, muted continuation], followed by `description`.
   aboutLead: [
@@ -79,7 +79,7 @@ export const Bio = {
     "I build web applications, with a growing focus on AI engineering.",
   ],
   description:
-    "Over the past 2.5 years at a Swedish software company, I've shipped features for an investment management platform covering 650K+ companies, an AI usage observability platform tracking 50+ developers, and an AI-driven interview platform. I work closely with clients to turn business needs into clear requirements and reliable, user-friendly software.",
+    "With 4 years of professional experience—most recently building and shipping production applications for Scandinavian clients at a Swedish software company—I've delivered end-to-end features across an investment management platform covering 650K+ companies, an AI usage observability platform tracking 50+ developers, and an AI-driven interview platform. I work directly with clients to understand business needs, clarify requirements, and turn them into practical, user-friendly solutions.",
   github: "https://github.com/sazedur-siam",
   resume:
     "https://drive.google.com/file/d/1j7WgpYKSRDY-KgBz-6IF7w5PWFxFzr1J/view?usp=drive_link",
@@ -161,7 +161,7 @@ export const skills = [
   {
     title: "AI Practices",
     skills: [
-      { name: "AI-Native SDLC", icon: TbSitemap },
+      { name: "AI-Native SDLC Implementation", icon: TbSitemap },
       { name: "Claude Code", icon: SiClaude, color: "#D97757" },
       { name: "OpenSpec", icon: TbFileText },
     ],
@@ -188,7 +188,7 @@ export const experiences = [
             summary: "Investment Management System",
             stack: ["React", "TypeScript", "TanStack Query", "Lexical", "dnd kit"],
             points: [
-              "Dealflow: Built a company screening and analysis module for 650K+ Swedish companies, using investment metrics data to help users identify suitable investment opportunities. Helped to find 5 potential investment companies.",
+              "Dealflow: Built a company screening and analysis module for 650K+ Swedish companies, using investment metrics data to help users identify suitable investment opportunities. Helped identify 5 potential investment companies.",
               "Hot Deals: Built a deal management workflow for moving selected companies from Dealflow into active opportunities, with outreach tracking, communication history, and deal stages.",
               "Actions: Built a centralized task management module for internal, portfolio, and personal work, allowing users to create, assign, and track tasks in one place.",
               "Meetings: Built a meeting management module with a customized Lexical-based rich text editor for recording discussions, decisions, and follow-ups.",
@@ -207,24 +207,33 @@ export const experiences = [
             summary: "AI interview platform",
             stack: ["React", "TypeScript", "Zustand", "WebSocket"],
             points: [
-              "Developed an AI interview platform for first-round interviews, making it easier to sort candidates.",
+              "Developed an AI interview platform for first-round interviews, completing 100+ successful interviews to streamline candidate screening.",
             ],
           },
         ],
       },
     ],
   },
-];
-
-export const training = [
   {
-    id: 1,
+    id: 2,
     img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPFdj1NGoUXBUelRa-tlKoPUE5cxfdV96IzCg1OcNciQ&s",
-    role: "Career Development Program",
-    company: "Spring Rain Private Ltd, Dhaka, Bangladesh",
+    company: "Spring Rain Private Ltd",
+    location: "Dhaka, Bangladesh",
     date: "Jan 2024 - Jun 2024",
+    role: "Full-stack Software Engineering Training",
     desc: "Completed professional training in JavaScript, Node.js, Express.js, React, Git, ClickUp, and basic SQA.",
     skills: ["JavaScript", "Node.js", "Express.js", "React", "Git", "ClickUp", "SQA"],
+  },
+  {
+    id: 3,
+    company: "Innovatica Software Lab",
+    location: "Dhaka, Bangladesh",
+    date: "Jan 2023 - Dec 2023",
+    role: "Junior Project Manager",
+    points: [
+      "Managed project workflows, maintained Jira tickets, and tracked task progress across development cycles.",
+      "Facilitated team meetings and delivered regular project status updates to keep stakeholders aligned on timelines and deliverables.",
+    ],
   },
 ];
 
@@ -235,26 +244,8 @@ export const education = [
     school: "Daffodil International University",
     date: "Apr 2018 - Jul 2022",
     grade: "CGPA 3.62/4.00",
-    desc: "I completed my Bachelor's degree in Computer Science and Engineering from Daffodil International University. During my time there, I gained a strong foundation in software development, algorithms, data structures, and web technologies. I also participated in various projects and internships that helped me apply my theoretical knowledge to real-world scenarios.", 
+    desc: "I completed my Bachelor's degree in Computer Science and Engineering from Daffodil International University. During my time there, I gained a strong foundation in software development, algorithms, data structures, and web technologies. I also participated in various projects and internships that helped me apply my theoretical knowledge to real-world scenarios.",
     degree: "B.Sc. in Computer Science & Engineering",
-  },
-  {
-    id: 1,
-    img: "https://udayan.edu.bd/image/ub_logo.jpg",
-    school: "Udayan Uchcha Madhyamik Bidyalaya",
-    date: "July 2015 - Apr 2017",
-    grade: "4.42",
-    desc: "I completed my Higher Secondary degree from here.",
-    degree: "Higher Secondary Certificate (Science)",
-  },
-  {
-    id: 2,
-    img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPi56jTJH68vU1EsRc1_1o1y15iLzqOinxTPh9DKCYYw&s",
-    school: "Abdur Rob School and College",
-    date: "Jan 2014 - Apr 2015",
-    grade: "5.00",
-    desc: "I completed my Secondary School Certificate here.",
-    degree: "Secondary School Certificate (Science)",
   },
 ];
 
@@ -347,7 +338,6 @@ export const navLinks = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
-  { label: "Training", href: "#training" },
   { label: "Education", href: "#education" },
   { label: "Projects", href: "#projects" },
   { label: "Contact", href: "#contact" },
